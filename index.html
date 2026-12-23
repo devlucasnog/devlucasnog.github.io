@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lucas Lopes | Roblox Gameplay &amp; Systems Programmer</title>
+  <meta name="description" content="Roblox programmer building gameplay systems, UI and scalable architecture for games like Eleons and Family Zone, across mobile, PC and console." />
+  <meta name="theme-color" content="#17171b" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Lucas Lopes | Roblox Gameplay &amp; Systems Programmer" />
+  <meta property="og:description" content="Gameplay systems, UI and scalable architecture for Roblox games across mobile, PC and console." />
+  <meta property="og:url" content="https://devlucasnog.github.io/" />
+  <meta property="og:image" content="https://devlucasnog.github.io/assets/img/share.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Lucas Lopes, Roblox gameplay and systems programmer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://devlucasnog.github.io/" />
+  <link rel="icon" type="image/png" href="./assets/img/favicon.png" />
+  <link rel="preload" href="./assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="./assets/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <a class="skip" href="#work">Skip to projects</a>
+
+  <header class="topbar">
+    <div class="wrap topbar__in">
+      <a href="#top" class="brand"><img src="./assets/img/face.webp" alt="" width="34" height="34" /><span>LUCAS<b>LOPES</b></span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#stack">Stack</a>
+        <a href="#about">About</a>
+        <a href="#community">Community</a>
+      </nav>
+      <a href="#contact" class="btn btn--green btn--sm topbar__cta">Contact me</a>
+      <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu"><span></span><span></span></button>
+    </div>
+    <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile" hidden>
+      <a href="#work">Work</a>
+      <a href="#stack">Stack</a>
+      <a href="#about">About</a>
+      <a href="#community">Community</a>
+      <a href="#contact">Contact me</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="studs" aria-hidden="true"></div>
+      <span class="brick brick--1" aria-hidden="true"></span><span class="brick brick--2" aria-hidden="true"></span><span class="brick brick--3" aria-hidden="true"></span>
+      <div class="wrap hero__in">
+        <div>
+          <p class="tag"><span class="dot"></span> Available for new projects</p>
+          <h1 class="hero__title">
+            <span class="line">I build the <mark>systems</mark></span>
+            <span class="line">behind Roblox games.</span>
+          </h1>
+          <p class="hero__lead">I'm Lucas Lopes, a Roblox programmer from Brazil. I've built battles for Eleons, co-op gameplay for Family Zone and live events for games with billions of visits.</p>
+          <div class="hero__ctas">
+            <a href="#work" class="btn btn--green btn--lg">See my work</a>
+            <a href="#contact" class="btn btn--ghost btn--lg">Get in touch</a>
+          </div>
+        </div>
+
+        <div class="hero__char">
+          <img class="hero-noob" src="./assets/img/noob-1.webp" alt="Lucas's Roblox character running, wearing blue mirrored sunglasses" width="909" height="1100" />
+        </div>
+      </div>
+
+      <div class="wrap">
+        <ul class="stats">
+          <li><strong data-stat="total" data-count>31M+</strong><span>visits on games I helped build</span></li>
+          <li><strong data-count>10+</strong><span>years programming</span></li>
+          <li><strong data-count>46K+</strong><span>YouTube subscribers</span></li>
+          <li><strong data-count>3.5K+</strong><span>students taught</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED ============ -->
+    <section id="work" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="kicker">Featured work</p>
+          <h2 class="h2 reveal-words">A creature RPG and an official Roblox experience.</h2>
+        </div>
+
+        <!-- To use a gameplay clip, add data-video="./assets/video/name.mp4" to a tab button. The image becomes its poster. -->
+        <article class="feature" style="--c: #a48bff">
+          <div class="window" data-gallery>
+            <div class="window__bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <div class="window__tabs" role="group" aria-label="Eleons images">
+                <button type="button" aria-pressed="true" data-img="./assets/games/eleons-boss.webp" data-alt="Three trainers facing a winged boss with a segmented health bar">Boss battle</button>
+                <button type="button" aria-pressed="false" data-img="./assets/games/eleons-battle.webp" data-alt="Two level 99 Eleons fighting beside their trainer">Trainer battle</button>
+                <button type="button" aria-pressed="false" data-img="./assets/games/eleons-catch.webp" data-alt="Player throwing a capture disc at a wild Eleon">Wild catch</button>
+              </div>
+            </div>
+            <div class="window__media"><img src="./assets/games/eleons-boss.webp" alt="Three trainers facing a winged boss with a segmented health bar" width="768" height="432" /></div>
+          </div>
+          <div class="feature__body">
+            <p class="feature__role">Gameplay &amp; UI Programmer</p>
+            <h3 class="feature__title"><img src="./assets/games/eleons-icon.webp" alt="" width="56" height="56" />Eleons</h3>
+            <p class="lead">A creature-collecting RPG with over 140 species. I built core systems for its battles, progression and story.</p>
+            <dl class="facts">
+              <div><dt>Visits</dt><dd data-stat="eleons.visits">1.8M+</dd></div>
+              <div><dt>Player rating</dt><dd data-stat="eleons.rating">95%</dd></div>
+              <div><dt>Studio</dt><dd>EleonsCo.</dd></div>
+            </dl>
+            <a class="btn btn--blue" href="https://www.roblox.com/games/135338626509366" target="_blank" rel="noopener">Play Eleons on Roblox</a>
+          </div>
+          <ul class="systems" aria-label="Systems I built for Eleons">
+            <li><b>Battles</b><span>Trainer and boss fights, plus wild encounters</span></li>
+            <li><b>Progression</b><span>Crafting and egg incubation systems</span></li>
+            <li><b>Exploration</b><span>Interactive world map with fast travel</span></li>
+            <li><b>Story</b><span>Branching dialogue and cutscene system</span></li>
+            <li><b>UI</b><span>Data-driven, with touch and gamepad support</span></li>
+          </ul>
+        </article>
+
+        <article class="feature feature--rev" style="--c: #ff9a7a">
+          <div class="window" data-gallery>
+            <div class="window__bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <div class="window__tabs" role="group" aria-label="Family Zone images">
+                <button type="button" aria-pressed="true" data-img="./assets/games/family-zone-duo.webp" data-alt="Two avatars holding hands beside a green creature">Co-op duo</button>
+                <button type="button" aria-pressed="false" data-img="./assets/games/family-zone-challenge.webp" data-alt="Avatar in front of a row of crystals and a scoreboard">Challenge</button>
+                <button type="button" aria-pressed="false" data-img="./assets/games/family-zone-world.webp" data-alt="Avatar running past a stone arch and a pool">World</button>
+              </div>
+            </div>
+            <div class="window__media"><img src="./assets/games/family-zone-duo.webp" alt="Two avatars holding hands beside a green creature" width="768" height="432" loading="lazy" /></div>
+          </div>
+          <div class="feature__body">
+            <p class="feature__role">Programmer</p>
+            <h3 class="feature__title"><img src="./assets/games/family-zone-icon.webp" alt="" width="56" height="56" loading="lazy" />Family Zone</h3>
+            <p class="lead">An official Roblox Education experience where two players team up and learn how to stay safe online.</p>
+            <dl class="facts">
+              <div><dt>Visits</dt><dd data-stat="familyZone.visits">29.1M+</dd></div>
+              <div><dt>Published by</dt><dd>Roblox Education</dd></div>
+              <div><dt>Studio</dt><dd>MindTrust</dd></div>
+            </dl>
+            <a class="btn btn--blue" href="https://www.roblox.com/games/100862092707544" target="_blank" rel="noopener">Play Family Zone on Roblox</a>
+          </div>
+          <ul class="systems" aria-label="Systems I built for Family Zone">
+            <li><b>Co-op gameplay</b><span>Short, playful challenges that two players take on together</span></li>
+            <li><b>Onboarding</b><span>Mechanics that teach platform literacy and online safety through play</span></li>
+            <li><b>UGC rewards</b><span>Free avatar items earned through objectives, on mobile, PC and console</span></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ LIVE EVENTS ============ -->
+    <section id="events" class="section section--alt">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="kicker">Live events</p>
+          <h2 class="h2 reveal-words">Events inside games with billions of visits.</h2>
+        </div>
+        <div class="events">
+          <article class="event" style="--c: #ffb35c">
+            <img class="event__img" src="./assets/games/erlc.webp" alt="ER:LC police officer facing robbers outside a building at night" width="768" height="432" loading="lazy" />
+            <div class="event__body">
+              <p class="feature__role">Halloween event</p>
+              <h3><img src="./assets/games/erlc-icon.webp" alt="" width="48" height="48" loading="lazy" />Emergency Response: Liberty County</h3>
+              <p>I programmed the Halloween event quest and implemented its SFX and VFX, making sure it worked on every platform.</p>
+              <ul class="pills"><li>Quest programming</li><li>SFX and VFX</li><li>Cross-platform</li></ul>
+              <div class="event__foot"><p><strong data-stat="erlc.visits">1.6B+</strong> game visits</p><a class="link" href="https://www.roblox.com/games/2534724415" target="_blank" rel="noopener">View on Roblox</a></div>
+            </div>
+          </article>
+          <article class="event" style="--c: #5fe18a">
+            <img class="event__img" src="./assets/games/catalog-avatar-creator.webp" alt="Catalog Avatar Creator menu with featured items, hair, clothing and accessories" width="768" height="432" loading="lazy" />
+            <div class="event__body">
+              <p class="feature__role">Admin abuse events</p>
+              <h3><img src="./assets/games/catalog-avatar-creator-icon.webp" alt="" width="48" height="48" loading="lazy" />Catalog Avatar Creator</h3>
+              <p>I helped create the admin abuse system and built several special events for it, with their logic, SFX and VFX, from boss fights to physics-driven hurricanes.</p>
+              <ul class="pills"><li>Admin abuse system</li><li>Boss fights</li><li>Combat</li><li>Physics events</li><li>SFX and VFX</li></ul>
+              <div class="event__foot"><p><strong data-stat="catalog.visits">8.5B+</strong> game visits</p><a class="link" href="https://www.roblox.com/games/7041939546" target="_blank" rel="noopener">View on Roblox</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MORE PROJECTS ============ -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="kicker">More projects</p>
+          <h2 class="h2 reveal-words">Simulators, runners, a bank and sushi.</h2>
+        </div>
+        <div class="levels">
+          <div class="levels__menu" role="tablist" aria-label="More projects" aria-orientation="vertical">
+            <button class="lv is-active" type="button" role="tab" id="tab-mimi" aria-selected="true" aria-controls="p-mimi" style="--c: var(--cyan)">
+              <img src="./assets/games/mimis-dream-builders-icon.webp" alt="" width="56" height="56" loading="lazy" />
+              <span><b>Mimi's Dream Builders</b><small>Lead developer</small></span>
+            </button>
+            <button class="lv" type="button" role="tab" id="tab-kick" aria-selected="false" aria-controls="p-kick" style="--c: var(--purple)">
+              <img src="./assets/games/kick-a-ball-icon.webp" alt="" width="56" height="56" loading="lazy" />
+              <span><b>Kick a Ball Simulator</b><small><i data-stat="kickABall.visits">210K+</i> visits</small></span>
+            </button>
+            <button class="lv" type="button" role="tab" id="tab-caixa" aria-selected="false" aria-controls="p-caixa" style="--c: var(--blue)">
+              <img src="./assets/games/caixa-icon.webp" alt="" width="56" height="56" loading="lazy" />
+              <span><b>CAIXA UNIVERSE</b><small><i data-stat="caixa.visits">149K+</i> visits</small></span>
+            </button>
+            <button class="lv" type="button" role="tab" id="tab-galo" aria-selected="false" aria-controls="p-galo" style="--c: #c9c9d3">
+              <img src="./assets/games/galo-race-icon.webp" alt="" width="56" height="56" loading="lazy" />
+              <span><b>Galo Race</b><small><i data-stat="galoRace.visits">81K+</i> visits</small></span>
+            </button>
+            <button class="lv" type="button" role="tab" id="tab-catch" aria-selected="false" aria-controls="p-catch" style="--c: var(--green)">
+              <img src="./assets/games/catch-and-craft-icon.webp" alt="" width="56" height="56" loading="lazy" />
+              <span><b>Catch and Craft!</b><small><i data-stat="catchAndCraft.visits">32K+</i> visits</small></span>
+            </button>
+            <button class="lv" type="button" role="tab" id="tab-sushi" aria-selected="false" aria-controls="p-sushi" style="--c: var(--yellow)">
+              <img src="./assets/games/merge-a-sushi-icon.webp" alt="" width="56" height="56" loading="lazy" />
+              <span><b>Merge A Sushi</b><small>Personal project</small></span>
+            </button>
+          </div>
+
+          <div class="levels__stage">
+            <div class="lvp" id="p-mimi" role="tabpanel" aria-labelledby="tab-mimi">
+              <img class="lvp__img" src="./assets/games/mimis-dream-builders.webp" alt="Cartoon kids walking dogs beside a colorful town square" width="768" height="432" loading="lazy" />
+              <div class="lvp__body">
+                <p class="feature__role">Lead Developer</p>
+                <h3>Mimi's Dream Builders</h3>
+                <p>A world where players earn, save, invest and donate on the way to a pet dog. At Hermit Crab Studio, I implemented every gameplay mechanic, along with analytics, SFX, VFX and a UI that adapts to any device, with controller support.</p>
+                <ul class="pills"><li>All gameplay mechanics</li><li>Analytics</li><li>Responsive UI</li><li>Controller support</li><li>SFX and VFX</li></ul>
+                <a class="link" href="https://www.roblox.com/games/84388923427645" target="_blank" rel="noopener">Play on Roblox</a>
+              </div>
+            </div>
+            <div class="lvp" id="p-kick" role="tabpanel" aria-labelledby="tab-kick" hidden>
+              <img class="lvp__img" src="./assets/games/kick-a-ball.webp" alt="Player lining up a kick down a rainbow lane towards a giant bat" width="768" height="432" loading="lazy" />
+              <div class="lvp__body">
+                <p class="feature__role">Programmer</p>
+                <h3>Kick a Ball Simulator</h3>
+                <p>I architected the core code structure and built the key systems on top of it, including UI, animations and VFX.</p>
+                <ul class="pills"><li>Core architecture</li><li>Egg hatching</li><li>Inventory</li><li>Spreadsheet integration</li><li>Monetization</li></ul>
+                <a class="link" href="https://www.roblox.com/games/118514044661922" target="_blank" rel="noopener">Play on Roblox</a>
+              </div>
+            </div>
+            <div class="lvp" id="p-caixa" role="tabpanel" aria-labelledby="tab-caixa" hidden>
+              <img class="lvp__img" src="./assets/games/caixa-farm.webp" alt="Colorful monster mascots in front of a crop field" width="768" height="432" loading="lazy" />
+              <div class="lvp__body">
+                <p class="feature__role">Programmer</p>
+                <h3>CAIXA UNIVERSE</h3>
+                <p>A branded world for CAIXA, one of Brazil's largest banks. I led full-cycle development of the core mechanics, including a virtual investment system for financial education.</p>
+                <ul class="pills"><li>Racing</li><li>Farming</li><li>Tycoon</li><li>Exploration</li><li>Central lobby</li><li>Virtual investing</li></ul>
+                <a class="link" href="https://www.roblox.com/games/131872423586473" target="_blank" rel="noopener">Play on Roblox</a>
+              </div>
+            </div>
+            <div class="lvp" id="p-galo" role="tabpanel" aria-labelledby="tab-galo" hidden>
+              <img class="lvp__img" src="./assets/games/galo-race.webp" alt="Rooster mascot in a black and white striped jersey sprinting across a stadium" width="768" height="432" loading="lazy" />
+              <div class="lvp__body">
+                <p class="feature__role">Programmer</p>
+                <h3>Galo Race</h3>
+                <p>An endless runner themed around Brazilian football club Atlético Mineiro. I created the core running mechanic and the architecture the whole project is built on.</p>
+                <ul class="pills"><li>Endless runner mechanic</li><li>Project architecture</li></ul>
+                <a class="link" href="https://www.roblox.com/games/95423176261993" target="_blank" rel="noopener">Play on Roblox</a>
+              </div>
+            </div>
+            <div class="lvp" id="p-catch" role="tabpanel" aria-labelledby="tab-catch" hidden>
+              <img class="lvp__img" src="./assets/games/catch-and-craft.webp" alt="Player firing a grapple gun at a giant stone dragon" width="768" height="432" loading="lazy" />
+              <div class="lvp__body">
+                <p class="feature__role">Programmer</p>
+                <h3>Catch and Craft!</h3>
+                <p>Grapple wild animals, bring them home and turn what they drop into recipes. I developed the core gameplay and the economy that keeps earning while players are offline.</p>
+                <ul class="pills"><li>Grapple capture</li><li>Idle and offline economy</li><li>Crafting and selling</li><li>Server-wide Mythic events</li><li>Monetization</li></ul>
+                <a class="link" href="https://www.roblox.com/games/76764205789199" target="_blank" rel="noopener">Play on Roblox</a>
+              </div>
+            </div>
+            <div class="lvp" id="p-sushi" role="tabpanel" aria-labelledby="tab-sushi" hidden>
+              <img class="lvp__img" src="./assets/games/merge-a-sushi.webp" alt="Sushi chef with crossed arms behind a table full of sushi" width="768" height="432" loading="lazy" />
+              <div class="lvp__body">
+                <p class="feature__role">Personal project</p>
+                <h3>Merge A Sushi</h3>
+                <p>Merge ingredients into rarer sushi, complete the recipe collection and serve a conveyor of customers who keep paying while you're offline.</p>
+                <a class="link" href="https://www.roblox.com/games/77683720355977" target="_blank" rel="noopener">Play on Roblox</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section id="stack" class="section section--alt">
+      <div class="wrap split">
+        <div>
+          <p class="kicker">Stack</p>
+          <h2 class="h2 reveal-words">Code a team can keep building on.</h2>
+          <p class="lead">I've set the core architecture for games like Kick a Ball Simulator and Galo Race. These are the languages, tools and libraries I work with.</p>
+        </div>
+        <div class="explorer">
+          <div class="explorer__head">Explorer</div>
+          <div class="ex-row"><span class="ex-ico" style="--c: var(--blue)"></span><b>Languages</b><span>Luau, TypeScript</span></div>
+          <div class="ex-row"><span class="ex-ico" style="--c: var(--green)"></span><b>Workflow</b><span>Git, Rojo, Wally, Rokit</span></div>
+          <div class="ex-row"><span class="ex-ico" style="--c: var(--yellow)"></span><b>Data</b><span>ProfileStore, Replica</span></div>
+          <div class="ex-row"><span class="ex-ico" style="--c: var(--purple)"></span><b>State and structure</b><span>Charm, Component</span></div>
+          <div class="ex-row"><span class="ex-ico" style="--c: var(--cyan)"></span><b>Platforms</b><span>Mobile, PC, Console</span></div>
+          <div class="ex-row"><span class="ex-ico" style="--c: var(--red)"></span><b>Specialties</b><span>Architecture, gameplay, live-ops</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="wrap split split--about">
+        <div class="viewport">
+          <div class="viewport__bar"><span>Viewport</span></div>
+          <div class="viewport__stage">
+            <div class="baseplate" aria-hidden="true"></div>
+            <div class="select-box">
+              <span class="select-box__label">Workspace.Lucas</span>
+              <i class="h h--tl"></i><i class="h h--tr"></i><i class="h h--bl"></i><i class="h h--br"></i>
+              <img src="./assets/img/face.webp" alt="Lucas's avatar: a yellow blocky face with a black cap and blue sunglasses" width="288" height="288" loading="lazy" />
+            </div>
+          </div>
+        </div>
+        <div>
+          <p class="kicker">About</p>
+          <h2 class="h2 reveal-words">10 years of code, the last 4 in Roblox.</h2>
+          <p class="lead">I live in Brazil and make Roblox games professionally, full-time and on contract. I've worked on original games, branded worlds and educational experiences.</p>
+          <ul class="studios" aria-label="Studios I have worked with">
+            <li>EleonsCo.</li>
+            <li>MindTrust</li>
+            <li>Barrier Four</li>
+            <li>Baobab Studios</li>
+            <li>Hermit Crab Studio</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ COMMUNITY ============ -->
+    <section id="community" class="section community">
+      <div class="wrap">
+        <div class="section__head">
+          <p class="kicker">Community</p>
+          <h2 class="h2 reveal-words">I also teach what I build.</h2>
+        </div>
+        <div class="cards3">
+          <article class="card">
+            <strong>2025</strong>
+            <h3>Gamescom Latam speaker</h3>
+            <p>Invited by Roblox as a guest speaker.</p>
+          </article>
+          <article class="card">
+            <strong>46K+</strong>
+            <h3>YouTube channel</h3>
+            <p>Roblox development content in Portuguese.</p>
+            <a class="link" href="https://www.youtube.com/@programadorroblox" target="_blank" rel="noopener">Watch Programador Roblox</a>
+          </article>
+          <article class="card">
+            <strong>3.5K+</strong>
+            <h3>Udemy students</h3>
+            <p>From my Roblox development course. I also created RBX Academy.</p>
+            <a class="link" href="https://rbxacademy.com/" target="_blank" rel="noopener">Visit RBX Academy</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="final">
+      <div class="wrap">
+        <div class="final__in">
+          <img src="./assets/img/noob-5.webp" alt="" width="771" height="820" loading="lazy" class="final__noob" />
+          <div>
+            <h2 class="h2">Have a game that needs building?</h2>
+            <p class="lead">I'm available for new projects. Tell me about the game and the role you need, by email or Discord.</p>
+            <div class="final__ctas">
+              <a href="mailto:dev.lucasnog@gmail.com" class="btn btn--green btn--lg">Email me</a>
+              <button type="button" class="btn btn--ghost btn--lg" id="copy-discord" data-copy="programadorroblox">Copy Discord: programadorroblox</button>
+            </div>
+            <p class="final__mail">dev.lucasnog@gmail.com</p>
+            <span class="sr" id="copy-status" role="status"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__in">
+      <p>© 2026 Lucas Lopes</p>
+      <nav aria-label="Social">
+        <a href="https://www.youtube.com/@programadorroblox" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.udemy.com/course/roblox-studio-2024/" target="_blank" rel="noopener">Udemy</a>
+        <a href="https://rbxacademy.com/" target="_blank" rel="noopener">RBX Academy</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="./js/vendor/gsap.min.js"></script>
+  <script src="./js/vendor/ScrollTrigger.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>

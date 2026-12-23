@@ -1,0 +1,45 @@
+{
+  "updated": "2026-12-23",
+  "games": {
+    "eleons": {
+      "visits": 1844962,
+      "rating": 95
+    },
+    "familyZone": {
+      "visits": 29108027,
+      "rating": 75
+    },
+    "kickABall": {
+      "visits": 210414,
+      "rating": 98
+    },
+    "caixa": {
+      "visits": 149550,
+      "rating": 88
+    },
+    "catchAndCraft": {
+      "visits": 32885,
+      "rating": 89
+    },
+    "galoRace": {
+      "visits": 81245,
+      "rating": 93
+    },
+    "mimis": {
+      "visits": 968,
+      "rating": 93
+    },
+    "mergeASushi": {
+      "visits": 3764,
+      "rating": 65
+    },
+    "erlc": {
+      "visits": 1627556341,
+      "rating": 91
+    },
+    "catalog": {
+      "visits": 8558062317,
+      "rating": 94
+    }
+  }
+}
