@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "games": {
     "eleons": {
-      "visits": 9358101,
+      "visits": 9737884,
       "rating": 96
     },
     "familyZone": {
-      "visits": 29576895,
+      "visits": 29622882,
       "rating": 75
     },
     "kickABall": {
-      "visits": 210423,
+      "visits": 210425,
       "rating": 98
     },
     "caixa": {
-      "visits": 149560,
+      "visits": 149562,
       "rating": 88
     },
     "catchAndCraft": {
@@ -30,15 +30,15 @@
       "rating": 93
     },
     "mergeASushi": {
-      "visits": 3765,
+      "visits": 3766,
       "rating": 65
     },
     "erlc": {
-      "visits": 1630395528,
+      "visits": 1630695434,
       "rating": 91
     },
     "catalog": {
-      "visits": 8618633545,
+      "visits": 8625790999,
       "rating": 94
     }
   }
